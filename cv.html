@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hannah McGough — CV</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="description" content="CV for Hannah McGough, Brand & Marketing Executive.">
+<meta name="description" content="CV for Hannah McGough, Brand &amp; Marketing Executive.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
 <style>
   :root{
     --chartreuse:#EBFB79; --lilac:#C2BAEC; --peach:#F4C9A8; --cream:#F4EDE7; --cream-deep:#E2DBCE;
@@ -116,7 +116,7 @@
   @media screen and (max-width:560px){.strengths,.highlights{grid-template-columns:1fr}}
 
   /* PRINT = the downloadable PDF */
-  @page{size:letter;margin:0.55in 0.6in}
+  @page{size:letter;margin:0.45in 0.55in}
   @media print{
     html,body{background:#fff;font-size:10pt}
     .page{opacity:1;animation:none}
@@ -196,13 +196,34 @@
     .role:not(:first-of-type){break-inside:avoid}
     .contact a[href*="linkedin"]::after{content:": linkedin.com/in/hannahmcgough"}
   }
+
+/* Common results and compact, single-column skills for all lens exports. */
+.highlights .hl:last-child .num{font-size:clamp(20px,2.2vw,30px);line-height:1.15}
+@media print{
+ html,body{font-variant-ligatures:none;font-feature-settings:"liga" 0}
+ .core-strengths{display:block!important}
+ .highlights{display:block;margin-bottom:8pt}
+ .hl,.hl+.hl{display:block;padding:3pt 0!important;border:none}
+ .hl .num,.hl .lbl,.hl .src{display:inline;font-size:9pt!important;line-height:1.3;margin:0;letter-spacing:0;text-transform:none}
+ .hl .num{font-weight:700}.hl .lbl::before,.hl .src::before{content:" — "}
+ .strengths{display:block}
+ .strengths>div{margin:3pt 0;break-inside:avoid}
+ .strengths h3{display:inline;font-size:8pt;letter-spacing:0;border:0;margin:0;padding:0}
+ .strengths h3::after{content:": "}
+ .strengths ul,.strengths li{display:inline;font-size:8pt;line-height:1.3;padding:0;border:0}
+ .strengths li:not(:last-child)::after{content:", "}
+ .core-strengths{break-inside:avoid}
+ .section-head{break-after:avoid}
+ .core-strengths .section-head{margin-bottom:4pt}
+ #featured li{break-inside:avoid}
+}
 </style>
 </head>
 <body>
 <div class="page">
 
   <nav class="nav">
-    <a href="/" class="wordmark"><img src="./logo.png" alt="hm*" onerror="this.outerHTML='<span class=&quot;txt&quot;>hm*</span>'"></a>
+    <a href="/" class="wordmark"><img src="./logo.png" alt="hm*" onerror="this.outerHTML='&lt;span class=&quot;txt&quot;&gt;hm*&lt;/span&gt;'"></a>
     <div class="nav-actions">
       <a href="/" class="hide-sm">See the work <span class="arr">→</span></a>
       <button class="pdf" onclick="window.print()">Download PDF <span class="arr">↓</span></button>
@@ -212,9 +233,8 @@
   <header class="hero">
     <div class="eyebrow"><span>Curriculum Vitae</span><span class="line"></span><span>Bangkok · US home base: California</span></div>
     <h1 class="hero-name">Hannah McGough</h1>
-    <p class="hero-title" id="lens-title">Brand &amp; Marketing Executive<span class="sep">/</span>Positioning, Go-to-Market, Creative Direction and Growth for Consumer Brands</p>
-    <p class="hero-deck">I bring creative vision, commercial instinct and strategic leadership together to build brands, unlock growth and turn business opportunities into compelling consumer experiences.</p><p class="master-intro">Over the past decade, I've worked across enterprise sales, retail buying at Sephora, the founding team of Riley Rose, executive marketing leadership and my own creative studio serving 30+ consumer brands.</p><p class="master-intro">Having worked on both sides of the brand-agency relationship, I understand how to identify opportunities, articulate a compelling vision and align teams, partners and resources to bring it to life. My hands-on creative and commercial experience informs how I lead, make decisions and recognize potential.</p>
-    <div class="contact">
+    <p class="hero-title" id="lens-title">Brand &amp; Marketing Executive / Positioning, Go-to-Market, Creative Direction and Growth for Consumer Brands</p>
+    <p class="hero-deck">I connect the creative and commercial sides of a brand: what makes the work beautiful, and what makes a buyer, a partner or a customer say yes. Most people are trained in one. I've worked in both.</p><p class="master-intro">I started on Sephora's buying team, helping bring K-beauty to US retail, and was headhunted by Forever 21 to the founding team of its new beauty retailer. I've since held the CMO seat, and for six years I've run my own studio for 30+ brands, including Suave, ChapStick and Real Techniques. Every client came to me through the work and word of mouth. I've never paid to win business.</p><p class="master-intro">A shampoo, a hotel, a retailer and a recording artist are brands in the same sense: a world people want to step into, with many ways in, whether that's a product, a stay, a store, a show or a feed. Most of my career has been moving brands from one form into another: a CBD brand into a recovery ritual at Pilates studios, a skincare line into a smoothie, a hotel pool into a festival-weekend pop-up, and a house into a series of rooms, each one its own brand world.</p><p class="master-intro">Now I want to bring that to one company, with the team and resources to take its brand further, in every form it takes.</p><div class="contact">
       <a href="mailto:hello@hannahmcgough.com">hello@hannahmcgough.com</a>
       <a href="https://www.linkedin.com/in/hannahmcgough" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://hannahmcgough.com" target="_blank" rel="noopener">hannahmcgough.com</a>
@@ -224,11 +244,11 @@
     </div>
   </header>
 
-  <section class="expertise section" aria-label="Explore expertise">
+  <section class="highlights" aria-label="Results"><div class="hl"><div class="num">30+ brands</div><div class="lbl">Including Suave, ChapStick and Real Techniques; $1M+ in contracts, all inbound</div><div class="src">Hannah McGough Studio</div></div><div class="hl"><div class="num">16%</div><div class="lbl">Share of Riley Rose revenue tied to the in-store services program I created</div><div class="src">Forever 21 / Riley Rose</div></div><div class="hl"><div class="num">300+ stores</div><div class="lbl">Adopted the service standards and brand training I built</div><div class="src">Forever 21 / Riley Rose</div></div><div class="hl"><div class="num">WSJ · Forbes · Vogue Business</div><div class="lbl">Earned press, no paid placement</div><div class="src">Blank Beauty</div></div></section><section class="expertise section" aria-label="Explore expertise">
     <div class="lens-tabs" role="tablist" aria-label="Expertise">
-      <button id="tab-creative" role="tab" aria-selected="true" aria-controls="lens-panel" data-lens="creative">✦ Creative &amp; Strategy</button>
-      <button id="tab-commercial" role="tab" aria-selected="false" aria-controls="lens-panel" data-lens="commercial" tabindex="-1">↗ Commercial &amp; Partnerships</button>
-      <button id="tab-media" role="tab" aria-selected="false" aria-controls="lens-panel" data-lens="media" tabindex="-1">🎬 Media &amp; Entertainment</button>
+      <button id="tab-creative" role="tab" aria-selected="true" aria-controls="lens-panel" data-lens="creative">Creative &amp; Strategy</button>
+      <button id="tab-commercial" role="tab" aria-selected="false" aria-controls="lens-panel" data-lens="commercial" tabindex="-1">Commercial &amp; Partnerships</button>
+      <button id="tab-media" role="tab" aria-selected="false" aria-controls="lens-panel" data-lens="media" tabindex="-1">Campaigns &amp; Production</button>
     </div>
     <div id="lens-panel" role="tabpanel" aria-labelledby="tab-creative">
       <p id="lens-intro"></p>
@@ -241,13 +261,13 @@
     <div class="section-head"><span class="roman">i</span><h2>Core strengths <span class="it">across every side of the table</span></h2></div>
     <div class="strengths">
       <div><h3>Strategy &amp; Growth</h3><ul>
-        <li>Brand strategy and positioning</li><li>Go-to-market and launch</li><li>Building marketing functions from zero</li><li>DTC, CRM and e-commerce</li><li>Paid creative direction and testing</li><li>Budget allocation and performance reporting</li></ul></div>
+        <li>Brand strategy and positioning</li><li>Go-to-market and launch</li><li>Building and leading marketing functions</li><li>DTC, CRM and e-commerce</li><li>Creative direction across paid, social and retail channels</li></ul></div>
       <div><h3>Brand &amp; Creative</h3><ul>
         <li>Brand identity systems: naming, logo, typography, packaging</li><li>Creative direction</li><li>Photo and video production</li><li>Original copy and brand voice</li><li>Social and integrated campaigns</li></ul></div>
       <div><h3>Partnerships &amp; Channels</h3><ul>
         <li>Retail and brand partnerships</li><li>Creator and influencer programs</li><li>Events and live brand moments</li><li>Trade shows</li><li>Earned press</li></ul></div>
       <div><h3>Leadership &amp; Operations</h3><ul>
-        <li>Team, agency and cross-functional leadership</li><li>Operating systems: Notion, Asana, Slack</li><li>AI workflows</li><li>P&amp;L and scoping</li></ul></div>
+        <li>Team, agency and cross-functional leadership</li><li>Operating systems: Notion, Asana, Slack</li><li>AI workflows</li><li>Studio P&amp;L ownership</li></ul></div>
     </div>
   </section>
 
@@ -260,19 +280,19 @@
         <h3 class="company">Hannah McGough Studio</h3>
         <p class="title">Founder and Creative Director</p>
         <ul class="wins">
-          <li>Lead brand strategy, identity, creative direction and campaigns for 30+ consumer brands including Disney, ChapStick, Suave, Real Techniques, TOMS and Leverden. All business inbound; $1M+ in contracts; own P&amp;L, scoping and delivery.</li>
-          <li>Led a core team of 3 content strategists and producers throughout, plus production crews of up to 20.</li>
-          <li>Build brands from zero: positioning, naming, brand books, logo, typography, custom packaging, website and CRM copy, ready for retail pitch and DTC launch.</li>
-          <li>Direct and produce the assets: shot lists, casting, styling, photo and video shoots, graphic design and post-production. Manage creator networks to build performance asset libraries for social and paid.</li>
-          <li>Direct paid creative alongside media buyers and agencies: briefing, reading performance and deciding what to make, scale and turn off.</li>
-          <li>Produce live brand moments: a Saguaro Hotels partnership across Coachella and Stagecoach weekends, a multi-week spa takeover in Seoul for Leverden, and a 200-guest "Content House" funded entirely by tiered brand sponsorships.</li>
-        </ul>
+          <li data-id="studio-brands">Lead brand strategy, identity, creative direction and campaigns for 30+ consumer brands including Disney, ChapStick, Suave, Real Techniques, TOMS and Leverden. All business inbound; $1M+ in contracts; own P&amp;L, scoping and delivery.</li>
+          <li data-id="studio-team">Led a core team of 3 content strategists and producers throughout, plus production crews of up to 20.</li>
+          <li data-id="studio-build">Build brands from zero: positioning, naming, brand books, logo, typography, custom packaging, website and CRM copy, ready for retail pitch and DTC launch.</li>
+          <li data-id="studio-produce">Direct and produce the assets: shot lists, casting, styling, photo and video shoots, graphic design and post-production. Manage creator networks to build performance asset libraries for social and paid.</li>
+          <li data-id="studio-paid">Direct paid creative alongside media buyers and agencies: briefing, reading performance and deciding what to make, scale and turn off.</li>
+          <li data-id="studio-live">Produce live brand moments: a Saguaro Hotels partnership across Coachella and Stagecoach weekends, a multi-week spa takeover in Seoul for Leverden, and a 200-guest "Content House" funded entirely by tiered brand sponsorships.</li>
+        <li data-id="suave-billboard">Produced, directed and styled Suave's Times Square digital billboard campaign end to end, and oversaw the edit.</li><li data-id="disney-moana">Produced the Disney × Walmart Moana 2 national retail campaign in a one-week window, subcontracted through Disney's long-standing agency partner, including minor-compliance logistics.</li></ul>
         <div class="sub">
           <div class="sub-label">Recent engagements · 2026</div>
           <ul class="wins">
-            <li><span><b>Aspire</b> (natural energy drink, on shelf 8+ years): ran sales and industry analysis to find the real consumer occasions, then developed three positioning territories, each with a campaign platform, taglines, visual direction and an evidence rating. Leading the brand refresh for a January 2027 launch, with AI-built toolkits, dashboards and templates for the team.</span></li>
-            <li><span><b>Superbiome</b> (microbiome skincare): built the brand and go-to-market foundation on a lean budget, from naming and positioning to a launch playbook with funnel and KPI frameworks. Built the company's operating system in Notion, including the org chart and next-hire plan.</span></li>
-            <li><span><b>Hada Labo Tokyo</b> (via Stories International): delivered three creative directions for the brand's US market launch on a tight turnaround.</span></li>
+            <li data-id="eng-aspire"><span><b>Aspire</b> (natural energy drink, on shelf 8+ years): ran sales and industry analysis to find the real consumer occasions, then developed three positioning territories, each with a campaign platform, taglines, visual direction and an evidence rating. Leading the brand refresh for a January 2027 launch, with AI-built toolkits, dashboards and templates for the team.</span></li>
+            <li data-id="eng-superbiome"><span><b>Superbiome</b> (microbiome skincare): built the brand and go-to-market foundation from naming and positioning to a launch playbook with funnel and KPI frameworks. Built the company's operating system in Notion, including the org chart and next-hire plan.</span></li>
+            <li data-id="eng-hadalabo"><span><b>Hada Labo Tokyo</b> (via Stories International): delivered three creative directions for the brand's US market launch on a tight turnaround.</span></li>
           </ul>
         </div>
         <a class="img-link" href="/#i">Imagery on homepage <span class="arr">↗</span></a>
@@ -285,13 +305,13 @@
         <h3 class="company">Blank Beauty</h3>
         <p class="title">Chief Marketing Officer</p>
         <ul class="wins">
-          <li>Led the B2B-to-DTC transition, owning positioning and go-to-market and building the marketing function across CRM, paid media, organic social, creator partnerships and PR. Grew DTC revenue from $0 to $30K/month in the first quarter.</li>
-          <li>Was the first to articulate the brand: new brand identity and creative production, plus the brand book and messaging guidelines.</li>
-          <li>Created every product launch and every nail color released, based on trend reports and my own analysis of customer data.</li>
-          <li>Owned marketing and messaging for the Custom Complexion launch (spring 2026), which debuted at CosmoProf Miami. Designed and ran the trade show booth myself, booking 30+ partner meetings and securing activation offers from ORLY and IPSY.</li>
-          <li>Put the brand's first PR and paid media agencies in place. Scaled paid media from $10K to $100K/month at a sustained 3.0 ROAS, using campaign reporting and creative testing to guide budget allocation.</li>
-          <li>Managed 2 direct reports and led the product, tech and sales department heads on a dotted line, plus external agencies. Moved the team from Basecamp and Google Drive onto Notion, Asana and Slack, with cross-channel reporting, campaign reviews and creative workflows.</li>
-          <li>Built creator and social programs to 12K+ organic followers. Earned press in WSJ, Forbes, Vogue Business and Entrepreneur, with no paid placement.</li>
+          <li data-id="blank-dtc">Led the B2B-to-DTC transition, owning positioning and go-to-market and building the marketing function across CRM, paid media, organic social, creator partnerships and PR. Grew DTC revenue from near-zero to $30K/month in the first quarter.</li>
+          <li data-id="blank-identity">Was the first to articulate the brand: new brand identity, packaging and creative production, replacing AI-generated product renders with the brand's first real photography, copy and social, plus the brand book and messaging guidelines.</li>
+          <li data-id="blank-launches">Created every product launch and every nail color released, based on trend reports and my own analysis of customer data.</li>
+          <li data-id="blank-cosmoprof">Owned marketing and messaging for the Custom Complexion launch (spring 2026), which debuted at CosmoProf Miami. Led the trade show booth design and execution, booking 30+ partner meetings and securing activation offers from ORLY and IPSY.</li>
+          <li data-id="blank-paid">Put the brand's first PR and paid media agencies in place. Scaled paid media from $10K to $100K/month at a sustained 3.0 ROAS, using campaign reporting and creative testing to guide budget allocation.</li>
+          <li data-id="blank-team">Managed 2 direct reports and led the formula, product and sales department heads on a dotted line, plus external agencies. Moved the team from Basecamp and Google Drive onto Notion, Asana and Slack, with cross-channel reporting, campaign reviews and creative workflows.</li>
+          <li data-id="blank-social">Built creator and social programs to 12K+ organic followers. Earned press in WSJ, Forbes, Vogue Business and Entrepreneur, with no paid placement.</li>
         </ul>
       </div>
     </article>
@@ -302,9 +322,9 @@
         <h3 class="company">Beauty Bakerie</h3>
         <p class="title">Director of Marketing &amp; E-commerce</p>
         <ul class="wins">
-          <li>Fully owned creative and e-commerce. Led brand repositioning for prestige retail entry across ULTA, Nordstrom, Target, CVS, Douglas and Selfridges: oversaw the packaging redesign, led every new product launch, and directed the website, product photography and campaign assets.</li>
-          <li>Scaled DTC e-commerce to $200K/month through CRM, email automation and a creator program adding 20 new influencer partnerships a month.</li>
-          <li>Partnered directly with the founder on brand strategy and commercial priorities. Managed 3 direct reports and directed 3 department heads, including product and formula, on a dotted line, plus external PR partners. Set ad budget allocation with agencies. Secured Good Morning America and a CosmoProf keynote.</li>
+          <li data-id="bakerie-reposition">Owned e-commerce and the brand's look as it scaled into major retail: refreshed packaging, rebuilt the website, brought in stronger design and photography talent, and led founder-led campaigns, giving the retail team the brand to back its pitches to Selfridges, Morphe, CVS, Nordstrom, ULTA, Target and Douglas.</li>
+          <li data-id="bakerie-dtc">Scaled DTC e-commerce to $200K/month through CRM, email automation and a creator program adding 20 new influencer partnerships a month.</li>
+          <li data-id="bakerie-founder">Became the brand's first dedicated DTC lead, a role the founder had run herself. Partnered directly with the founder on brand strategy and worked as the bridge between e-commerce, retail, accounts and PR. Managed 2 direct reports (web development and site engineering). Set ad budget allocation with agencies. Secured Good Morning America and a CosmoProf keynote.</li>
         </ul>
         <a class="img-link" href="/#gallery-beauty-bakerie">Imagery on homepage <span class="arr">↗</span></a>
       </div>
@@ -316,7 +336,7 @@
         <h3 class="company">Selfies</h3>
         <p class="title">Co-Founder</p>
         <ul class="wins">
-          <li>Co-founded and led a cannabis brand that became the #1 pre-roll at MedMen, California's top cannabis retailer. Oversaw packaging design, product naming, photo shoots, social media, events and retail training.</li>
+          <li data-id="selfies-medmen">Co-founded and led a cannabis brand that became the #1 pre-roll at MedMen, California's top cannabis retailer. Oversaw packaging design, product naming, photo shoots, social media, events and retail training.</li>
         </ul>
       </div>
     </article>
@@ -325,12 +345,12 @@
       <div class="role-meta"><span class="role-dates">2017 – 2019</span><span class="role-loc">Los Angeles, CA</span><span class="tag founder">Founding team</span></div>
       <div class="role-body">
         <h3 class="company">Forever 21 / Riley Rose</h3>
-        <p class="title">Head of Brand Education &amp; Sales · promoted from Sr. Brand Marketing Coordinator</p>
+        <p class="title">Head of Brand Education (official title: Head of Service &amp; Selling) · promoted from Sr. Brand Marketing Coordinator, founding team</p>
         <ul class="wins">
-          <li>Owned the brand partnership program, the retailer's whole brand-involvement layer, which grew to 16% of total Riley Rose revenue. It combined in-store beauty services as a gift with purchase, ticketed and purchase-to-enter master classes, and deluxe sampling from participating brands.</li>
-          <li>Served as the brand lead: owned how partner brands showed up in store (print, visual merchandising, displays, planograms, installs and buyer placements) and on Riley Rose's site and social. The only team member with multi-brand merchant experience, from Sephora.</li>
-          <li>Sourced, pitched and onboarded indie and Korean beauty brands across 20+ locations, including COSRX and TONYMOLY, and brought Dedcool, Starface and Truly Beauty into retail.</li>
-          <li>Developed national training for 200+ beauty professionals and service standards later adopted across 300+ Forever 21 stores.</li>
+          <li data-id="riley-department">Built the department from scratch as its first head, reporting to Forever 21's VP of Operations: brand education, in-store beauty services, skincare-expert and facialist certifications, a hiring program for licensed cosmetologists and estheticians with a pay premium, and the company's first learning management system for brand training.</li><li data-id="riley-services">Created and ran the in-store beauty services program, with brand-sponsored makeovers and services unlocked by a minimum spend, which was tied to 16% of total Riley Rose revenue. Tracked through receipt redemptions and customer satisfaction surveys I wrote and launched.</li>
+          <li data-id="riley-launch">As brand lead before launch, shaped the store concept and brand mix with the founding family and buyers, trained the apparel visual merchandising team on multi-brand beauty fixtures, sat in on brand pitch calls, and helped indie brands get retail-ready for their first launch.</li><li data-id="riley-brandlead">Served as the brand lead: owned how partner brands showed up in store (print, visual merchandising, displays, planograms, installs and buyer placements) and on Riley Rose's site and social. The only team member with multi-brand merchant experience, from Sephora.</li>
+          <li data-id="riley-sourcing">Sourced, pitched and onboarded indie and Korean beauty brands across 20+ locations, including COSRX and TONYMOLY, and brought Dedcool, Starface and Truly Beauty into retail.</li>
+          <li data-id="riley-training">Developed national training for 200+ beauty professionals and service standards later adopted across 300+ Forever 21 stores.</li>
         </ul>
       </div>
     </article>
@@ -339,21 +359,21 @@
       <div class="role-meta"><span class="role-dates">2016 – 2017</span><span class="role-loc">San Francisco, CA</span></div>
       <div class="role-body">
         <h3 class="company">Sephora</h3>
-        <p class="title">Merchandise Coordinator, Buying Team</p>
+        <p class="title">Merchandise Coordinator, Buying Team · Lifestyle &amp; Trend, Sephora's largest skincare team by revenue</p>
         <ul class="wins">
-          <li>Supported a $200M merchandising portfolio across spa, sun, tanning and K-beauty, with sales and performance reporting to inform assortment and retail marketing.</li>
-          <li>Supported the US retail launch of emerging brands that became category leaders, including Laneige, Glow Recipe, Sol de Janeiro and Supergoop, and vetted new product submissions across categories.</li>
-        </ul>
+          <li data-id="sephora-portfolio">Supported a $200M merchandising portfolio across spa, sun, tanning and K-beauty, with sales and performance reporting to inform assortment and retail marketing.</li>
+          <li data-id="sephora-launches">As part of the team that brought K-beauty to major US retail, supported the US launch of brands that became category leaders, including Laneige, Glow Recipe, Sol de Janeiro and Supergoop.</li>
+        <li data-id="sephora-nps">Reviewed new product submissions for every merchant team (color, hair, men's and fragrance), screening emerging brands against the head merchants' criteria and setting up buyer meetings.</li></ul>
       </div>
     </article>
 
     <article class="role">
-      <div class="role-meta"><span class="role-dates">Jan 2015 – 2016</span></div>
+      <div class="role-meta"><span class="role-dates">2015 – 2016</span></div>
       <div class="role-body">
         <h3 class="company">AT&amp;T</h3>
-        <p class="title">Enterprise Sales</p>
+        <p class="title">Account Executive, Business Sales Leadership Development Program</p>
         <ul class="wins">
-          <li>Ranked #1 nationally before moving into beauty retail.</li>
+          <li data-id="att-rank">Graduated #1 in AT&amp;T's Business Sales Leadership Development Program class, with a top-seller award and induction into the Executive Leadership Circle. Then exceeded quota as an account executive in Manhattan, a competitor-dominated territory, with clients including Charlotte Tilbury and Proenza Schouler.</li>
         </ul>
         <a class="img-link" href="/#gallery-att">Imagery on homepage <span class="arr">↗</span></a>
       </div>
@@ -365,7 +385,7 @@
         <h3 class="company">Hatfetti</h3>
         <p class="title">Founder &amp; Creative Director</p>
         <ul class="wins">
-          <li>Built and launched a sustainable accessories brand from concept to market, owning product design, brand identity, packaging, e-commerce and go-to-market. Secured pop-up placements across hospitality, including Saguaro Hotels and Soho House Nashville.</li>
+          <li data-id="hatfetti-launch">Built and launched a sustainable accessories brand from concept to market, owning product design, brand identity, packaging, e-commerce and go-to-market. Secured pop-up placements across hospitality, including Saguaro Hotels and Soho House Nashville.</li>
         </ul>
       </div>
     </article>
@@ -375,8 +395,8 @@
     <div class="section-head"><span class="roman">iii</span><h2>Education &amp; tools</h2></div>
     <div class="two">
       <div>
-        <div class="item"><b>Cornell University</b>B.S. Communication &amp; Media Studies + B.A. Film, 2015. Graduated early, Dec. 2014 · 3x Dean's List · Sr. Editor, The Cornell Daily Sun · VP of Marketing, Slope Media Group</div>
-        <div class="item"><b>Belong Institute</b>Community Leadership Certification, Inaugural Cohort, 2023</div>
+        <div class="item"><b>Cornell University</b>B.S., Communication, Film Minor · College of Agriculture and Life Sciences, 2015. Completed early, December 2014 · 3x Dean's List · Sr. Editor, The Cornell Daily Sun · VP of Marketing, Slope Media Group</div>
+        <div class="item">Marketing Intern, International &amp; Program Sales, Viacom/Nickelodeon (New York, summer 2014): experiential activations for SpongeBob SquarePants, Teenage Mutant Ninja Turtles and Dora the Explorer</div><div class="item"><b>Belong Institute</b>Community Leadership Certification, Inaugural Cohort, 2023</div>
       </div>
       <div>
         <div class="item"><b>Performance &amp; Analytics</b>Meta Ads Manager, TikTok Ads Manager, Google Analytics, Triple Whale, Shopify, Klaviyo</div>
@@ -396,30 +416,20 @@
 </div>
 
 <script>
-// Canonical accomplishments live only in the Experience list above. Each lens references
-// role/bullet indexes; never maintain separate rewritten versions of an accomplishment.
-const lenses = {
-  creative: {title: 'Creative & Strategic Leadership', intro: 'I connect brand positioning, creative vision and commercial priorities, aligning teams and partners around a clear direction for growth.', featured: [[0,0],[1,5],[2,2]]},
-  commercial: {title: 'Commercial & Relationship Leadership', intro: 'I bring enterprise sales, retail buying and brand leadership experience to partnerships, identifying opportunities and aligning the people and resources needed to grow them.', featured: [[0,0],[4,0],[5,0],[6,0]]},
-  media: {title: 'Media & Entertainment', intro: 'I bring brand strategy and creative direction to production, experiential work and entertainment partnerships, guiding teams toward stories and experiences that connect with audiences.', featured: [[0,1],[0,3],[0,5]]}
-};
-const roles = [...document.querySelectorAll('.role')];
+// Canonical accomplishments live in Experience, referenced by stable data-id values.
+const lenses = {"creative": {"title": "Creative & Strategy", "intro": "Identity, positioning and creative direction, set at the top and carried through every campaign, package and launch.", "featured": ["blank-identity", "bakerie-reposition", "eng-aspire", "riley-brandlead"]}, "commercial": {"title": "Commercial & Partnerships", "intro": "Buyer, brand and partnership experience: I know how brands earn shelf space, and how partnerships turn into results.", "featured": ["riley-services", "riley-department", "riley-launch", "sephora-nps", "blank-dtc"]}, "media": {"title": "Campaigns & Production", "intro": "Campaigns and live brand moments for consumer brands, leading crews, partners and sponsors from concept to the finished work.", "featured": ["suave-billboard", "disney-moana", "studio-live", "studio-team"]}};
 const tabs = [...document.querySelectorAll('[role="tab"]')];
 function selectLens(key, updateUrl = true) {
   if (!Object.hasOwn(lenses, key)) key = 'creative';
   const lens = lenses[key];
-  document.getElementById('lens-title').textContent = lens.title;
   document.getElementById('lens-intro').textContent = lens.intro;
   const featured = document.getElementById('featured');
-  featured.replaceChildren(...lens.featured.map(([roleIndex, bulletIndex]) => {
-    const role = roles[roleIndex];
+  featured.replaceChildren(...lens.featured.map(id => {
+    const original = document.querySelector('[data-id="' + id + '"]');
+    if (!original) throw new Error('Missing accomplishment: ' + id);
     const item = document.createElement('li');
-    const text = document.createElement('span');
-    const source = document.createElement('span');
-    source.className = 'featured-source';
-    source.textContent = role.querySelector('.company').textContent + ' — ';
-    text.append(source, document.createTextNode(role.querySelectorAll('.role-body > .wins > li')[bulletIndex].textContent));
-    item.append(text);
+    item.dataset.sourceId = id;
+    item.textContent = original.textContent;
     return item;
   }));
   tabs.forEach(tab => {
@@ -428,7 +438,7 @@ function selectLens(key, updateUrl = true) {
     tab.tabIndex = selected ? 0 : -1;
   });
   document.getElementById('lens-panel').setAttribute('aria-labelledby', 'tab-' + key);
-  document.title = 'Hannah McGough - ' + lens.title;
+  document.title = 'Hannah McGough - CV - ' + lens.title;
   if (updateUrl) {
     const url = new URL(location.href);
     url.searchParams.set('lens', key);
@@ -452,4 +462,3 @@ selectLens(new URL(location.href).searchParams.get('lens'), false);
 </script>
 </body>
 </html>
-
