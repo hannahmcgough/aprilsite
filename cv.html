@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hannah McGough — CV</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="CV for Hannah McGough, Brand & Marketing Executive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --chartreuse:#EBFB79; --lilac:#C2BAEC; --peach:#F4C9A8; --cream:#F4EDE7; --cream-deep:#E2DBCE;
+    --ink:#1A1817; --ink-soft:#5C504C; --ink-mute:#8C8079;
+    --hair:rgba(26,24,23,.16); --gutter:clamp(24px,4vw,72px);
+    --ease:cubic-bezier(.7,0,.2,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:var(--cream);color:var(--ink);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;font-size:16px}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .page{opacity:0;animation:page-in .6s .1s forwards var(--ease)}
+  @keyframes page-in{to{opacity:1}}
+
+  /* NAV */
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:24px var(--gutter);max-width:1280px;margin:0 auto}
+  .wordmark img{height:56px;width:auto;display:block}
+  .wordmark .txt{font-weight:700;font-size:20px;letter-spacing:-.02em}
+  .nav-actions{display:flex;gap:28px;align-items:center}
+  .nav-actions a,.nav-actions button{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:8px;background:none;border:none;font-family:inherit;cursor:pointer;padding-bottom:3px;border-bottom:1px solid transparent;transition:border-color .2s}
+  .nav-actions a:hover,.nav-actions button:hover{border-color:var(--ink)}
+  .nav-actions .pdf{background:var(--chartreuse);padding:10px 16px;border:1px solid var(--ink);border-radius:100px}
+  .nav-actions .pdf:hover{border-color:var(--ink);background:var(--ink);color:var(--chartreuse)}
+  .arr{font-family:'Instrument Serif',serif;font-style:italic;font-size:18px;letter-spacing:0;text-transform:none;font-weight:400}
+
+  /* HERO */
+  .hero{padding:clamp(32px,6vh,72px) var(--gutter) clamp(48px,7vh,88px);max-width:1280px;margin:0 auto}
+  .eyebrow{display:flex;align-items:center;gap:18px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);font-weight:500;margin-bottom:28px}
+  .eyebrow .line{flex:1;height:1px;background:var(--hair);max-width:160px}
+  .hero-name{font-weight:700;font-size:clamp(48px,8vw,112px);line-height:.88;letter-spacing:-.04em}
+  .hero-title{font-size:clamp(16px,1.6vw,20px);font-weight:600;margin-top:20px}
+  .hero-title .sep{color:var(--ink-mute);margin:0 8px;font-weight:400}
+  .hero-deck{font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(20px,2vw,26px);line-height:1.4;max-width:820px;margin-top:28px}
+  .contact{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:32px;font-size:13px;color:var(--ink-soft)}
+  .contact a{border-bottom:1px solid var(--hair);padding-bottom:1px}
+  .contact a:hover{color:var(--ink);border-color:var(--ink)}
+
+  /* HIGHLIGHTS */
+  .highlights{width:calc(100% - 2*var(--gutter));max-width:calc(1280px - 2*var(--gutter));margin:0 auto clamp(48px,7vh,88px);padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink)}
+  .hl{padding:24px 24px 24px 0;border-right:1px solid var(--hair)}
+  .hl+.hl{padding-left:24px}
+  .hl:last-child{border-right:none}
+  .hl .num{font-weight:700;font-size:clamp(28px,3vw,40px);letter-spacing:-.03em;line-height:1}
+  .hl .lbl{font-size:13px;line-height:1.5;color:var(--ink-soft);margin-top:10px}
+  .hl .src{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-mute);font-weight:600;margin-top:10px}
+
+  /* SECTION */
+  .section{width:calc(100% - 2*var(--gutter));max-width:calc(1280px - 2*var(--gutter));margin:0 auto;padding:clamp(48px,7vh,88px) 0 clamp(24px,3vh,40px);border-top:1px solid var(--hair)}
+  .section-head{display:flex;align-items:baseline;gap:18px;margin-bottom:28px}
+  .section-head .roman{font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(40px,5vw,64px);line-height:.85}
+  .section-head h2{font-weight:700;font-size:clamp(26px,3vw,40px);letter-spacing:-.025em;line-height:1}
+  .section-head h2 .it{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--ink-soft)}
+
+  /* STRENGTHS */
+  .strengths{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+  .strengths h3{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+  .strengths li{font-size:14px;line-height:1.5;color:var(--ink-soft);padding:7px 0;border-bottom:1px solid var(--hair)}
+
+  /* ROLES */
+  .role{display:grid;grid-template-columns:220px 1fr;gap:clamp(24px,3vw,56px);padding:34px 0;border-top:1px solid var(--hair)}
+  .role:first-of-type{border-top:1px solid var(--ink)}
+  .role-meta{display:flex;flex-direction:column;gap:8px}
+  .role-dates{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+  .role-loc{font-size:12px;color:var(--ink-mute)}
+  .tag{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);padding:4px 10px;background:rgba(26,24,23,.07);border-radius:100px;align-self:flex-start}
+  .tag.current{background:var(--chartreuse);color:var(--ink)}
+  .tag.lilac{background:var(--lilac);color:var(--ink)}
+  .tag.founder{background:var(--peach);color:var(--ink)}
+  .img-link{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ink-mute);border-bottom:1px solid var(--hair);padding-bottom:2px;transition:color .2s,border-color .2s}
+  .img-link:hover{color:var(--ink);border-color:var(--ink)}
+  .img-link .arr{font-size:15px}
+  .role-body{max-width:780px}
+  .company{font-weight:700;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;line-height:1.1}
+  .title{font-family:'Instrument Serif',serif;font-style:italic;font-size:19px;color:var(--ink-soft);margin-top:6px}
+  .wins{margin-top:16px;display:flex;flex-direction:column;gap:9px;font-size:14.5px;line-height:1.6}
+  .wins li{display:flex;gap:12px;align-items:flex-start}
+  .wins li::before{content:"✦";color:var(--ink);font-size:11px;flex-shrink:0;padding-top:4px;opacity:.55}
+  .wins b{font-weight:600}
+  .sub{margin-top:18px;padding:18px 20px;background:rgba(26,24,23,.04);border-left:2px solid var(--chartreuse)}
+  .sub-label{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink-mute);margin-bottom:10px}
+  .sub .wins{margin-top:0}
+  .see{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:2px}
+
+  /* EDU / TOOLS */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px)}
+  .item{padding:14px 0;border-top:1px solid var(--hair);font-size:14px;line-height:1.55;color:var(--ink-soft)}
+  .item:first-of-type{border-top:1px solid var(--ink)}
+  .item b{display:block;color:var(--ink);font-weight:600;font-size:15px;margin-bottom:3px}
+
+  /* FOOTER */
+  .footer{margin-top:clamp(48px,7vh,88px);background:var(--ink);color:var(--cream);padding:36px var(--gutter)}
+  .footer-row{max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(238,233,226,.6);font-weight:500}
+  .footer a{border-bottom:1px solid rgba(238,233,226,.3)}
+  .footer a:hover{color:var(--chartreuse);border-color:var(--chartreuse)}
+
+  @media screen and (max-width:980px){
+    .highlights{grid-template-columns:1fr 1fr}
+    .hl{padding:20px 16px 20px 0!important;border-right:none;border-bottom:1px solid var(--hair)}
+    .strengths{grid-template-columns:1fr 1fr}
+    .role{grid-template-columns:1fr;gap:12px}
+    .role-meta{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px}
+    .two{grid-template-columns:1fr}
+    .nav-actions .hide-sm{display:none}
+  }
+  @media screen and (max-width:560px){.strengths,.highlights{grid-template-columns:1fr}}
+
+  /* PRINT = the downloadable PDF */
+  @page{size:letter;margin:0.55in 0.6in}
+  @media print{
+    html,body{background:#fff;font-size:10pt}
+    .page{opacity:1;animation:none}
+    .nav,.footer,.see,.img-link{display:none!important}
+    .hero{padding:0 0 14pt}
+    .eyebrow{display:none}
+    .hero-name{font-size:30pt}
+    .hero-title{font-size:11.5pt;margin-top:6pt}
+    .hero-deck{font-size:12pt;margin-top:10pt;max-width:none}
+    .contact{margin-top:10pt;font-size:9.5pt;color:var(--ink)}
+    .contact a{border:none}
+    .contact .print-only{display:inline!important}
+    .highlights{width:auto;max-width:none;margin:0 0 12pt;padding:0;border-top:1pt solid var(--ink)}
+    .hl{padding:8pt 10pt 8pt 0!important}
+    .hl+.hl{padding-left:10pt!important}
+    .hl .num{font-size:16pt}
+    .hl .lbl{font-size:8.5pt;margin-top:4pt}
+    .hl .src{display:none}
+    .section{width:auto;max-width:none;padding:12pt 0 4pt;border-top:1pt solid var(--hair)}
+    .section-head{margin-bottom:8pt}
+    .section-head .roman{display:none}
+    .section-head h2{font-size:13pt;letter-spacing:.08em;text-transform:uppercase}
+    .section-head h2 .it{display:none}
+    .strengths{gap:12pt}
+    .strengths h3{font-size:7.5pt;margin-bottom:4pt;padding-bottom:3pt}
+    .strengths li{font-size:8.5pt;padding:2pt 0}
+    .role{grid-template-columns:1.25in 1fr;gap:14pt;padding:9pt 0}
+    .wins li,.sub{break-inside:avoid}
+    .strengths{grid-template-columns:repeat(4,1fr)}
+    .role-dates{font-size:7.5pt}
+    .role-loc{font-size:8pt}
+    .tag{display:none}
+    .company{font-size:12.5pt}
+    .title{font-size:11pt;margin-top:1pt}
+    .wins{margin-top:5pt;gap:3pt;font-size:9.5pt;line-height:1.4}
+    .wins li::before{font-size:7pt;padding-top:2pt}
+    .sub{margin-top:6pt;padding:6pt 9pt;background:none;border-left:1.5pt solid var(--ink-mute)}
+    .sub-label{font-size:7pt;margin-bottom:3pt}
+    .item{padding:5pt 0;font-size:9pt}
+    .item b{font-size:10pt}
+    a{color:inherit}
+  }
+  .print-only{display:none}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <nav class="nav">
+    <a href="/" class="wordmark"><img src="./logo.png" alt="hm*" onerror="this.outerHTML='<span class=&quot;txt&quot;>hm*</span>'"></a>
+    <div class="nav-actions">
+      <a href="/" class="hide-sm">See the work <span class="arr">→</span></a>
+      <button class="pdf" onclick="window.print()">Download PDF <span class="arr">↓</span></button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="eyebrow"><span>Curriculum Vitae</span><span class="line"></span><span>Bangkok · US home base: California</span></div>
+    <h1 class="hero-name">Hannah McGough</h1>
+    <p class="hero-title">Brand &amp; Marketing Executive<span class="sep">/</span>Positioning, Go-to-Market, Creative Direction and Growth for Consumer Brands</p>
+    <p class="hero-deck">I build consumer brands end to end, from positioning and go-to-market to the finished creative and the sales results. I own the strategy and build the marketing function, and I also art direct, write and produce the work. I don't hand off a deck.</p>
+    <div class="contact">
+      <a href="mailto:hello@hannahmcgough.com">hello@hannahmcgough.com</a>
+      <a href="https://www.linkedin.com/in/hannahmcgough" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://hannahmcgough.com" target="_blank" rel="noopener">hannahmcgough.com</a>
+      <span>Cornell University '15</span>
+      <a class="img-link" href="/" style="margin-top:0">Visual work on the homepage <span class="arr">↗</span></a>
+      <span class="print-only">Bangkok, Thailand · US home base: California</span>
+    </div>
+  </header>
+
+  <section class="highlights" aria-label="Highlights">
+    <div class="hl"><div class="num">$10K → $100K</div><div class="lbl">Monthly paid media scaled at a sustained 3.0 ROAS</div><div class="src">Blank Beauty, CMO</div></div>
+    <div class="hl"><div class="num">$200K/mo</div><div class="lbl">DTC e-commerce, plus prestige retail entry at ULTA, Nordstrom and Target</div><div class="src">Beauty Bakerie</div></div>
+    <div class="hl"><div class="num">16%</div><div class="lbl">Share of Riley Rose revenue from the brand partnership program I owned</div><div class="src">Forever 21 / Riley Rose</div></div>
+    <div class="hl"><div class="num">30+ brands</div><div class="lbl">Including Disney, ChapStick, Suave and TOMS; $1M+ in contracts, all inbound</div><div class="src">Hannah McGough Studio</div></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><span class="roman">i</span><h2>Core strengths <span class="it">across every side of the table</span></h2></div>
+    <div class="strengths">
+      <div><h3>Strategy &amp; Growth</h3><ul>
+        <li>Brand strategy and positioning</li><li>Go-to-market and launch</li><li>Building marketing functions from zero</li><li>DTC, CRM and e-commerce</li><li>Paid creative direction and testing</li><li>Budget allocation and performance reporting</li></ul></div>
+      <div><h3>Brand &amp; Creative</h3><ul>
+        <li>Brand identity systems: naming, logo, typography, packaging</li><li>Creative direction</li><li>Photo and video production</li><li>Original copy and brand voice</li><li>Social and integrated campaigns</li></ul></div>
+      <div><h3>Partnerships &amp; Channels</h3><ul>
+        <li>Retail and brand partnerships</li><li>Creator and influencer programs</li><li>Events and live brand moments</li><li>Trade shows</li><li>Earned press</li></ul></div>
+      <div><h3>Leadership &amp; Operations</h3><ul>
+        <li>Team, agency and cross-functional leadership</li><li>Operating systems: Notion, Asana, Slack</li><li>AI workflows</li><li>P&amp;L and scoping</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><span class="roman">ii</span><h2>Experience</h2></div>
+
+    <article class="role">
+      <div class="role-meta"><span class="role-dates">2020 – Present</span><span class="role-loc">Los Angeles, CA · working from Bangkok</span><span class="tag current">Current</span><span class="tag founder">Founder</span></div>
+      <div class="role-body">
+        <h3 class="company">Hannah McGough Studio</h3>
+        <p class="title">Founder and Creative Director</p>
+        <ul class="wins">
+          <li>Lead brand strategy, identity, creative direction and campaigns for 30+ consumer brands including Disney, ChapStick, Suave, Real Techniques, TOMS and Leverden. All business inbound; $1M+ in contracts; own P&amp;L, scoping and delivery.</li>
+          <li>Led a core team of 3 content strategists and producers throughout, plus production crews of up to 20.</li>
+          <li>Build brands from zero: positioning, naming, brand books, logo, typography, custom packaging, website and CRM copy, ready for retail pitch and DTC launch.</li>
+          <li>Direct and produce the assets: shot lists, casting, styling, photo and video shoots, graphic design and post-production. Manage creator networks to build performance asset libraries for social and paid.</li>
+          <li>Direct paid creative alongside media buyers and agencies: briefing, reading performance and deciding what to make, scale and turn off.</li>
+          <li>Produce live brand moments: a Saguaro Hotels partnership across Coachella and Stagecoach weekends, a multi-week spa takeover in Seoul for Leverden, and a 200-guest "Content House" funded entirely by tiered brand sponsorships.</li>
+        </ul>
+        <div class="sub">
+          <div class="sub-label">Recent engagements · 2026</div>
+          <ul class="wins">
+            <li><span><b>Aspire</b> (natural energy drink, on shelf 8+ years): ran sales and industry analysis to find the real consumer occasions, then developed three positioning territories, each with a campaign platform, taglines, visual direction and an evidence rating. Leading the brand refresh for a January 2027 launch, with AI-built toolkits, dashboards and templates for the team.</span></li>
+            <li><span><b>Superbiome</b> (microbiome skincare): built the brand and go-to-market foundation on a lean budget, from naming and positioning to a launch playbook with funnel and KPI frameworks. Built the company's operating system in Notion, including the org chart and next-hire plan.</span></li>
+            <li><span><b>Hada Labo Tokyo</b> (via Stories International): delivered three creative directions for the brand's US market launch on a tight turnaround.</span></li>
+          </ul>
+        </div>
+        <a class="img-link" href="/#i">Imagery on homepage <span class="arr">↗</span></a>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="role-meta"><span class="role-dates">Jul 2025 – Mar 2026</span><span class="role-loc">Los Angeles, CA</span><span class="tag lilac">C-Suite</span></div>
+      <div class="role-body">
+        <h3 class="company">Blank Beauty</h3>
+        <p class="title">Chief Marketing Officer</p>
+        <ul class="wins">
+          <li>Led the B2B-to-DTC transition, owning positioning and go-to-market and building the marketing function across CRM, paid media, organic social, creator partnerships and PR. Grew DTC revenue from $0 to $30K/month in the first quarter.</li>
+          <li>Was the first to articulate the brand: new brand identity and creative production, plus the brand book and messaging guidelines.</li>
+          <li>Created every product launch and every nail color released, based on trend reports and my own analysis of customer data.</li>
+          <li>Owned marketing and messaging for the Custom Complexion launch (spring 2026), which debuted at CosmoProf Miami. Designed and ran the trade show booth myself, booking 30+ partner meetings and securing activation offers from ORLY and IPSY.</li>
+          <li>Put the brand's first PR and paid media agencies in place. Scaled paid media from $10K to $100K/month at a sustained 3.0 ROAS, using campaign reporting and creative testing to guide budget allocation.</li>
+          <li>Managed 2 direct reports and led the product, tech and sales department heads on a dotted line, plus external agencies. Moved the team from Basecamp and Google Drive onto Notion, Asana and Slack, with cross-channel reporting, campaign reviews and creative workflows.</li>
+          <li>Built creator and social programs to 12K+ organic followers. Earned press in WSJ, Forbes, Vogue Business and Entrepreneur, with no paid placement.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="role-meta"><span class="role-dates">2019 – 2020</span><span class="role-loc">Los Angeles, CA</span></div>
+      <div class="role-body">
+        <h3 class="company">Beauty Bakerie</h3>
+        <p class="title">Director of Marketing &amp; E-commerce</p>
+        <ul class="wins">
+          <li>Fully owned creative and e-commerce. Led brand repositioning for prestige retail entry across ULTA, Nordstrom, Target, CVS, Douglas and Selfridges: oversaw the packaging redesign, led every new product launch, and directed the website, product photography and campaign assets.</li>
+          <li>Scaled DTC e-commerce to $200K/month through CRM, email automation and a creator program adding 20 new influencer partnerships a month.</li>
+          <li>Partnered directly with the founder on brand strategy and commercial priorities. Managed 3 direct reports and directed 3 department heads, including product and formula, on a dotted line, plus external PR partners. Set ad budget allocation with agencies. Secured Good Morning America and a CosmoProf keynote.</li>
+        </ul>
+        <a class="img-link" href="/#gallery-beauty-bakerie">Imagery on homepage <span class="arr">↗</span></a>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="role-meta"><span class="role-dates">2018 – 2021</span><span class="role-loc">Los Angeles, CA</span><span class="tag founder">Co-Founder</span></div>
+      <div class="role-body">
+        <h3 class="company">Selfies</h3>
+        <p class="title">Co-Founder</p>
+        <ul class="wins">
+          <li>Co-founded and led a cannabis brand that became the #1 pre-roll at MedMen, California's top cannabis retailer. Oversaw packaging design, product naming, photo shoots, social media, events and retail training.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="role-meta"><span class="role-dates">2017 – 2019</span><span class="role-loc">Los Angeles, CA</span><span class="tag founder">Founding team</span></div>
+      <div class="role-body">
+        <h3 class="company">Forever 21 / Riley Rose</h3>
+        <p class="title">Head of Brand Education &amp; Sales · promoted from Sr. Brand Marketing Coordinator</p>
+        <ul class="wins">
+          <li>Owned the brand partnership program, the retailer's whole brand-involvement layer, which grew to 16% of total Riley Rose revenue. It combined in-store beauty services as a gift with purchase, ticketed and purchase-to-enter master classes, and deluxe sampling from participating brands.</li>
+          <li>Served as the brand lead: owned how partner brands showed up in store (print, visual merchandising, displays, planograms, installs and buyer placements) and on Riley Rose's site and social. The only team member with multi-brand merchant experience, from Sephora.</li>
+          <li>Sourced, pitched and onboarded indie and Korean beauty brands across 20+ locations, including COSRX and TONYMOLY, and brought Dedcool, Starface and Truly Beauty into retail.</li>
+          <li>Developed national training for 200+ beauty professionals and service standards later adopted across 300+ Forever 21 stores.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="role-meta"><span class="role-dates">2016 – 2017</span><span class="role-loc">San Francisco, CA</span></div>
+      <div class="role-body">
+        <h3 class="company">Sephora</h3>
+        <p class="title">Merchandise Coordinator, Buying Team</p>
+        <ul class="wins">
+          <li>Supported a $200M merchandising portfolio across spa, sun, tanning and K-beauty, with sales and performance reporting to inform assortment and retail marketing.</li>
+          <li>Supported the US retail launch of emerging brands that became category leaders, including Laneige, Glow Recipe, Sol de Janeiro and Supergoop, and vetted new product submissions across categories.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="role-meta"><span class="role-dates">Jan 2015 – 2016</span></div>
+      <div class="role-body">
+        <h3 class="company">AT&amp;T</h3>
+        <p class="title">Enterprise Sales</p>
+        <ul class="wins">
+          <li>Ranked #1 nationally before moving into beauty retail.</li>
+        </ul>
+        <a class="img-link" href="/#gallery-att">Imagery on homepage <span class="arr">↗</span></a>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="role-meta"><span class="role-dates">2023 – Present</span><span class="role-loc">Los Angeles, CA</span><span class="tag founder">Founder</span></div>
+      <div class="role-body">
+        <h3 class="company">Hatfetti</h3>
+        <p class="title">Founder &amp; Creative Director</p>
+        <ul class="wins">
+          <li>Built and launched a sustainable accessories brand from concept to market, owning product design, brand identity, packaging, e-commerce and go-to-market. Secured pop-up placements across hospitality, including Saguaro Hotels and Soho House Nashville.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><span class="roman">iii</span><h2>Education &amp; tools</h2></div>
+    <div class="two">
+      <div>
+        <div class="item"><b>Cornell University</b>B.S. Communication &amp; Media Studies + B.A. Film, 2015. Graduated early, Dec. 2014 · 3x Dean's List · Sr. Editor, The Cornell Daily Sun · VP of Marketing, Slope Media Group</div>
+        <div class="item"><b>Belong Institute</b>Community Leadership Certification, Inaugural Cohort, 2023</div>
+      </div>
+      <div>
+        <div class="item"><b>Performance &amp; Analytics</b>Meta Ads Manager, TikTok Ads Manager, Google Analytics, Triple Whale, Shopify, Klaviyo</div>
+        <div class="item"><b>AI</b>Claude, Midjourney, Gemini, Perplexity, Cursor, CapCut</div>
+        <div class="item"><b>Operations</b>Notion, Asana, Monday, Smartsheet, Slack, Basecamp, Google Workspace, Microsoft Office, Canva</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <span>Last updated December 2026</span>
+      <span><a href="mailto:hello@hannahmcgough.com">hello@hannahmcgough.com</a></span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
