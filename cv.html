@@ -160,6 +160,42 @@
     a{color:inherit}
   }
   .print-only{display:none}
+
+  .master-intro{max-width:850px;font-size:15px;line-height:1.65;margin-top:16px;color:var(--ink-soft)}
+  .expertise{padding-top:24px;padding-bottom:36px}
+  .lens-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+  .lens-tabs button{font:inherit;font-size:13px;border:1px solid var(--ink);border-radius:24px;padding:12px 18px;background:transparent;color:var(--ink);cursor:pointer}
+  .lens-tabs button[aria-selected="true"]{background:var(--chartreuse);font-weight:600}
+  .lens-tabs button:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+  #lens-intro{font-size:18px;line-height:1.5;max-width:850px}
+  .featured-heading{font-size:11px;text-transform:uppercase;letter-spacing:.16em;margin-top:24px}
+  #featured{max-width:1000px}
+  .featured-source{font-size:12px;color:var(--ink-soft);font-weight:600}
+  @media print{
+    .hero{padding-bottom:9pt}.hero-deck{font:10pt/1.4 Arial,sans-serif;margin-top:8pt}
+    .master-intro{font-size:9pt;line-height:1.35;margin-top:5pt;max-width:none}
+    .lens-tabs,.core-strengths{display:none!important}
+    .expertise{padding:8pt 0}
+    #lens-intro{font-size:10pt;line-height:1.35}
+    .featured-heading{font-size:8pt;margin-top:7pt}
+    .featured-source{font-size:8pt}
+    .role{display:block;padding:7pt 0}
+    .role-meta{display:block;margin-bottom:3pt}
+    .role-dates,.role-loc{font-size:8pt;letter-spacing:0;margin-right:12pt}
+    .role-body{max-width:none}
+    .company,.title,.role-meta{break-after:avoid}
+    .title{font:italic 10pt Arial,sans-serif}
+    .wins{font-size:9pt;line-height:1.32;gap:3pt}
+    .wins li{display:block;padding-left:10pt;position:relative}
+    .wins li::before{content:"•";position:absolute;left:0;top:0;padding:0}
+    .two{display:block}.section-head h2{letter-spacing:0}
+    .item{padding:3pt 0;break-inside:avoid}
+    .item b{font-size:9pt;margin-bottom:1pt}
+    .section{padding-top:9pt}
+    .role{padding:6pt 0}
+    .role:not(:first-of-type){break-inside:avoid}
+    .contact a[href*="linkedin"]::after{content:": linkedin.com/in/hannahmcgough"}
+  }
 </style>
 </head>
 <body>
@@ -176,8 +212,8 @@
   <header class="hero">
     <div class="eyebrow"><span>Curriculum Vitae</span><span class="line"></span><span>Bangkok · US home base: California</span></div>
     <h1 class="hero-name">Hannah McGough</h1>
-    <p class="hero-title">Brand &amp; Marketing Executive<span class="sep">/</span>Positioning, Go-to-Market, Creative Direction and Growth for Consumer Brands</p>
-    <p class="hero-deck">I build consumer brands end to end, from positioning and go-to-market to the finished creative and the sales results. I own the strategy and build the marketing function, and I also art direct, write and produce the work. I don't hand off a deck.</p>
+    <p class="hero-title" id="lens-title">Brand &amp; Marketing Executive<span class="sep">/</span>Positioning, Go-to-Market, Creative Direction and Growth for Consumer Brands</p>
+    <p class="hero-deck">I bring creative vision, commercial instinct and strategic leadership together to build brands, unlock growth and turn business opportunities into compelling consumer experiences.</p><p class="master-intro">Over the past decade, I've worked across enterprise sales, retail buying at Sephora, the founding team of Riley Rose, executive marketing leadership and my own creative studio serving 30+ consumer brands.</p><p class="master-intro">Having worked on both sides of the brand-agency relationship, I understand how to identify opportunities, articulate a compelling vision and align teams, partners and resources to bring it to life. My hands-on creative and commercial experience informs how I lead, make decisions and recognize potential.</p>
     <div class="contact">
       <a href="mailto:hello@hannahmcgough.com">hello@hannahmcgough.com</a>
       <a href="https://www.linkedin.com/in/hannahmcgough" target="_blank" rel="noopener">LinkedIn</a>
@@ -188,14 +224,20 @@
     </div>
   </header>
 
-  <section class="highlights" aria-label="Highlights">
-    <div class="hl"><div class="num">$10K → $100K</div><div class="lbl">Monthly paid media scaled at a sustained 3.0 ROAS</div><div class="src">Blank Beauty, CMO</div></div>
-    <div class="hl"><div class="num">$200K/mo</div><div class="lbl">DTC e-commerce, plus prestige retail entry at ULTA, Nordstrom and Target</div><div class="src">Beauty Bakerie</div></div>
-    <div class="hl"><div class="num">16%</div><div class="lbl">Share of Riley Rose revenue from the brand partnership program I owned</div><div class="src">Forever 21 / Riley Rose</div></div>
-    <div class="hl"><div class="num">30+ brands</div><div class="lbl">Including Disney, ChapStick, Suave and TOMS; $1M+ in contracts, all inbound</div><div class="src">Hannah McGough Studio</div></div>
+  <section class="expertise section" aria-label="Explore expertise">
+    <div class="lens-tabs" role="tablist" aria-label="Expertise">
+      <button id="tab-creative" role="tab" aria-selected="true" aria-controls="lens-panel" data-lens="creative">✦ Creative &amp; Strategy</button>
+      <button id="tab-commercial" role="tab" aria-selected="false" aria-controls="lens-panel" data-lens="commercial" tabindex="-1">↗ Commercial &amp; Partnerships</button>
+      <button id="tab-media" role="tab" aria-selected="false" aria-controls="lens-panel" data-lens="media" tabindex="-1">🎬 Media &amp; Entertainment</button>
+    </div>
+    <div id="lens-panel" role="tabpanel" aria-labelledby="tab-creative">
+      <p id="lens-intro"></p>
+      <h2 class="featured-heading">Selected achievements</h2>
+      <ul id="featured" class="wins"></ul>
+    </div>
   </section>
 
-  <section class="section">
+  <section class="section core-strengths">
     <div class="section-head"><span class="roman">i</span><h2>Core strengths <span class="it">across every side of the table</span></h2></div>
     <div class="strengths">
       <div><h3>Strategy &amp; Growth</h3><ul>
@@ -352,5 +394,62 @@
   </footer>
 
 </div>
+
+<script>
+// Canonical accomplishments live only in the Experience list above. Each lens references
+// role/bullet indexes; never maintain separate rewritten versions of an accomplishment.
+const lenses = {
+  creative: {title: 'Creative & Strategic Leadership', intro: 'I connect brand positioning, creative vision and commercial priorities, aligning teams and partners around a clear direction for growth.', featured: [[0,0],[1,5],[2,2]]},
+  commercial: {title: 'Commercial & Relationship Leadership', intro: 'I bring enterprise sales, retail buying and brand leadership experience to partnerships, identifying opportunities and aligning the people and resources needed to grow them.', featured: [[0,0],[4,0],[5,0],[6,0]]},
+  media: {title: 'Media & Entertainment', intro: 'I bring brand strategy and creative direction to production, experiential work and entertainment partnerships, guiding teams toward stories and experiences that connect with audiences.', featured: [[0,1],[0,3],[0,5]]}
+};
+const roles = [...document.querySelectorAll('.role')];
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+function selectLens(key, updateUrl = true) {
+  if (!Object.hasOwn(lenses, key)) key = 'creative';
+  const lens = lenses[key];
+  document.getElementById('lens-title').textContent = lens.title;
+  document.getElementById('lens-intro').textContent = lens.intro;
+  const featured = document.getElementById('featured');
+  featured.replaceChildren(...lens.featured.map(([roleIndex, bulletIndex]) => {
+    const role = roles[roleIndex];
+    const item = document.createElement('li');
+    const text = document.createElement('span');
+    const source = document.createElement('span');
+    source.className = 'featured-source';
+    source.textContent = role.querySelector('.company').textContent + ' — ';
+    text.append(source, document.createTextNode(role.querySelectorAll('.role-body > .wins > li')[bulletIndex].textContent));
+    item.append(text);
+    return item;
+  }));
+  tabs.forEach(tab => {
+    const selected = tab.dataset.lens === key;
+    tab.setAttribute('aria-selected', String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+  });
+  document.getElementById('lens-panel').setAttribute('aria-labelledby', 'tab-' + key);
+  document.title = 'Hannah McGough - ' + lens.title;
+  if (updateUrl) {
+    const url = new URL(location.href);
+    url.searchParams.set('lens', key);
+    history.replaceState(null, '', url);
+  }
+}
+tabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => selectLens(tab.dataset.lens));
+  tab.addEventListener('keydown', event => {
+    let next;
+    if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+    if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
+    if (event.key === 'Home') next = 0;
+    if (event.key === 'End') next = tabs.length - 1;
+    if (next !== undefined) {
+      event.preventDefault(); tabs[next].focus(); selectLens(tabs[next].dataset.lens);
+    }
+  });
+});
+selectLens(new URL(location.href).searchParams.get('lens'), false);
+</script>
 </body>
 </html>
+
