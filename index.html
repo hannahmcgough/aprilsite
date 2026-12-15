@@ -41,8 +41,8 @@
 
   /* ───── BOOT ───── */
   .boot{position:fixed;inset:0;z-index:99999;background:var(--ink);display:flex;align-items:center;justify-content:center;overflow:hidden;animation:boot-out .65s 4.4s forwards var(--ease)}
-  .boot-grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:1fr;gap:2px;width:100vw;height:100vh}
-  .boot-tile{position:relative;overflow:hidden;opacity:0;background:#000000;animation:tile-in .65s var(--ease) forwards;animation-delay:calc(.06s * var(--i,0))}
+  .boot-grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));gap:2px;width:100%;height:100%}
+  .boot-tile{position:relative;min-width:0;min-height:0;overflow:hidden;opacity:0;background:#000000;animation:tile-in .65s var(--ease) forwards;animation-delay:calc(.025s * var(--i,0))}
   .boot-tile img{width:100%;height:100%;object-fit:cover;display:block}
   .boot-tile:nth-child(6n+1){background:linear-gradient(150deg,#000000,#000000)}
   .boot-tile:nth-child(6n+2){background:linear-gradient(140deg,#ffffff,#000000)}
@@ -57,7 +57,7 @@
   @keyframes boot-wash-in{from{opacity:0}to{opacity:1}}
   @keyframes boot-mark-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
   @keyframes boot-out{to{opacity:0;visibility:hidden}}
-  @media (max-width:640px){.boot-grid{grid-template-columns:repeat(4,1fr)}}
+  @media (max-width:640px){.boot-grid{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr))}.boot-tile:nth-last-child(-n+2){grid-column:span 2}}
   .page{opacity:0;animation:page-in .8s 4.5s forwards var(--ease)}
   @keyframes page-in{to{opacity:1}}
   /* skip boot when navigating between site pages within same session */
