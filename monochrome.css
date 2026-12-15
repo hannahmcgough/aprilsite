@@ -48,3 +48,8 @@ h1 span{color:#000}
 
 /* Article labels echo the approved social identity. */
 .notes .note .tag{border:2px solid transparent;border-radius:100px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(110deg,#7AADE8 0%,#C2BAEC 12%,#C2BAEC 40%,#A9C27A 52%,#EBFB79 65%,#F294BF 79%,#E92A99 91%,#FFB18E 100%) border-box!important;color:#000}
+
+/* Signature mark replaces the Philosophy label's rule. */
+.phil-label::before{content:"*";display:inline-block;flex-shrink:0;width:30px;height:32px;background:none;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:44px;font-weight:900;line-height:1;letter-spacing:0;text-transform:none;color:#C2BAEC;animation:philosophy-colour 16s linear infinite;transform:translateY(6px)}
+@keyframes philosophy-colour{0%,100%{color:#7AADE8}18%{color:#C2BAEC}40%{color:#A9C27A}55%{color:#EBFB79}72%{color:#E92A99}88%{color:#FFB18E}}
+@media(prefers-reduced-motion:reduce){.phil-label::before{animation:none;color:#C2BAEC}}
