@@ -45,3 +45,6 @@ h1 span{color:#000}
 .nav .studio-mark{border:0}
 @media(hover:hover) and (pointer:fine){body,a,button{cursor:none}.cursor{position:fixed;left:0;top:0;pointer-events:none;z-index:99998}}
 @media(hover:none),(pointer:coarse){.cursor{display:none}body,a,button{cursor:auto}}
+
+/* Article labels echo the approved social identity. */
+.notes .note .tag{border:2px solid transparent;border-radius:100px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(110deg,#7AADE8 0%,#C2BAEC 12%,#C2BAEC 40%,#A9C27A 52%,#EBFB79 65%,#F294BF 79%,#E92A99 91%,#FFB18E 100%) border-box!important;color:#000}
