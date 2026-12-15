@@ -36,7 +36,9 @@
 
   /* TOP BANNER */
   .banner{background:var(--chartreuse);padding:9px var(--gutter);display:flex;align-items:center;justify-content:center;font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink);font-weight:600;border-bottom:1px solid var(--ink);gap:10px}
-  .banner::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 0 rgba(0,0,0,.55);animation:pulse-dark 2s infinite}
+  .banner::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#36d475;box-shadow:0 0 0 0 rgba(54,212,117,.5);animation:availability-blink 2s ease-in-out infinite}
+  @keyframes availability-blink{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(54,212,117,.5)}50%{opacity:.35;box-shadow:0 0 0 6px rgba(54,212,117,0)}}
+  @media(prefers-reduced-motion:reduce){.banner::before{animation:none}}
   .banner a{color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:1px;margin-left:6px}
   @keyframes pulse-dark{0%{box-shadow:0 0 0 0 rgba(0,0,0,.45)}70%{box-shadow:0 0 0 8px rgba(0,0,0,0)}100%{box-shadow:0 0 0 0 rgba(0,0,0,0)}}
 
@@ -159,7 +161,8 @@
   .cta{background:var(--ink);color:var(--cream);padding:clamp(60px,8vh,100px) var(--gutter)}
   .cta-inner{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:24px;text-align:center;align-items:center}
   .cta .label{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:rgba(255,255,255,.5);font-weight:500;display:inline-flex;align-items:center;gap:10px}
-  .cta .label::before{content:"";display:inline-block;width:6px;height:6px;background:var(--chartreuse);border-radius:50%}
+  .cta .label::before{content:"*";display:inline-block;width:34px;height:40px;background:none;border-radius:0;color:#fff;font:900 48px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;transform-origin:50% 40%;animation:studio-breathe-spin 6s ease-in-out infinite;flex-shrink:0}
+  @media(prefers-reduced-motion:reduce){.cta .label::before{animation:none}}
   .cta h2{font-weight:700;font-size:clamp(32px,4.5vw,52px);line-height:1.05;letter-spacing:-.03em;color:var(--cream);max-width:680px}
   .cta h2 .it{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--chartreuse)}
   .cta-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;justify-content:center;margin-top:14px}
@@ -198,7 +201,7 @@
   .version b{color:var(--ink)}
 </style>
 <link rel="stylesheet" href="/monochrome.css?v=20261215">
-</head>
+<style>.timeline>.role:nth-child(1) .role-tag{background:#b7d6e4;color:#000}.timeline>.role:nth-child(2) .role-tag{background:#ffb38a;color:#000}.timeline>.role:nth-child(3) .role-tag{background:#ffd700;color:#000}.timeline>.role:nth-child(4) .role-tag{background:#ff80bf;color:#000}.timeline>.role:nth-child(5) .role-tag{background:#ffd1df;color:#000}</style></head>
 <body>
 
   <div class="cursor" id="cursor"><div class="cursor-i"></div></div>
@@ -251,27 +254,29 @@
       <!-- HANNAH MCGOUGH STUDIO (current) -->
       <div class="role">
         <div class="role-meta">
-          <span class="role-dates">Aug 2020 — Present <span class="duration">5 yrs 10 mos</span></span>
+          <span class="role-dates">2020 – Present</span>
           <span class="role-tag current">Current</span>
         </div>
         <div class="role-body">
-          <h3 class="role-title">Founder<span class="it">Brand &amp; Creative Director</span></h3>
-          <span class="role-company">Hannah McGough — Brand &amp; Marketing Studio</span>
-          <p class="role-desc">Following a career throughline of helping brands clarify and launch, founded a brand strategy and creative production studio serving 30+ consumer brands across <b>beauty, wellness, CPG, lifestyle &amp; fashion.</b> End-to-end ownership of <b>creative direction, production,</b> and <b>brand marketing</b> — from 0→1 launches to legacy revivals.</p>
+          <h3 class="role-title">Founder &amp; Creative Director</h3>
+          <span class="role-company">*hm Studio</span>
           <ul class="role-wins">
-            <li>Built brand worlds for early-stage names including Beauty Bakerie ($200K/mo DTC, acquisition exit), Pancake Now (Shark Tank), Premium Jane, HPPY Skin, EVER (acquisition exit), La Peony, Windskin.</li>
-            <li>Produced multi-month creative retainers for ChapStick &amp; Suave; national campaigns for Disney × Walmart (Moana 2), TOMS, Real Techniques, Alterna, YoungBlood, AT&amp;T.</li>
-            <li>Established repeatable creative + production systems clients run after engagements close.</li>
-          </ul>
+          <li data-id="studio-brands">Lead brand strategy, identity, creative direction and campaigns for 30+ consumer brands including ChapStick, Suave, Real Techniques, TOMS and Leverden. All business inbound; $1M+ in contracts; own P&amp;L, scoping and delivery.</li>
+          <li data-id="studio-team">Led a core team of 3 content strategists and producers throughout, plus production crews of up to 20.</li>
+          <li data-id="studio-build">Build brands from zero: positioning, naming, brand books, logo, typography, custom packaging, website and CRM copy, ready for retail pitch and DTC launch.</li>
+          <li data-id="studio-produce">Direct and produce the assets: shot lists, casting, styling, photo and video shoots, graphic design and post-production. Manage creator networks to build performance asset libraries for social and paid.</li>
+          <li data-id="studio-paid">Direct paid creative alongside media buyers and agencies: briefing, reading performance and deciding what to make, scale and turn off.</li>
+          <li data-id="studio-live">Produce live brand moments: a Saguaro Hotels partnership across Coachella and Stagecoach weekends, a multi-week spa takeover in Seoul for Leverden, and a 200-guest "Content House" funded entirely by tiered brand sponsorships.</li>
+        <li data-id="suave-billboard">Produced, directed and styled Suave's Times Square digital billboard campaign end to end, and oversaw the edit.</li></ul>
           <div class="role-cover"><img src="./experience-studio-1.jpg" alt="" onerror="this.style.display='none'"></div>
-          <p class="role-cover-cap">produced by <em>hm*</em></p>
+          <p class="role-cover-cap" aria-label="Work by Hannah McGough"><span aria-hidden="true" style="color:#000;font:900 30px/1 Helvetica,Arial,sans-serif">*</span></p>
 
           <details class="client-list" style="margin-top:24px">
             <summary>View full client roster <span class="ico">+</span></summary>
             <div class="roster">
               <div class="roster-row">
                 <span class="pill pill-lime">Creative</span>
-                <div class="roster-names">Alterna · AT&amp;T · ChapStick · Cycle Tea · Disney · Goldfaden MD · Hada Labo Tokyo · HPPY Skin · OurX · PancakeNow · Pure Kana · Puroast Coffee · Real Techniques · Suave · TIDL · Vida Cap · Windskin · Youngblood</div>
+                <div class="roster-names">Alterna · AT&amp;T · ChapStick · Cycle Tea · Goldfaden MD · Hada Labo Tokyo · HPPY Skin · OurX · PancakeNow · Pure Kana · Puroast Coffee · Real Techniques · Suave · TIDL · Vida Cap · Windskin · Youngblood</div>
               </div>
               <div class="roster-row">
                 <span class="pill pill-lilac">Advertising</span>
@@ -301,62 +306,60 @@
       <!-- BLANK BEAUTY CMO -->
       <div class="role">
         <div class="role-meta">
-          <span class="role-dates">Jul 2025 — Mar 2026 <span class="duration">9 mos</span></span>
+          <span class="role-dates">Jul 2025 – Mar 2026</span>
           <span class="role-tag">In-house · CMO</span>
         </div>
         <div class="role-body">
-          <h3 class="role-title">Chief Marketing Officer<span class="it">Beauty Tech · Venture-backed</span></h3>
-          <span class="role-company">Blank Beauty · Los Angeles</span>
-          <p class="role-desc">Led brand, go-to-market, and growth strategy for a venture-backed beauty tech, robotics and AI company. Built brand infrastructure from scratch — positioning, consumer research, full website &amp; social redesign, full-funnel marketing engine. Cross-functional across product, engineering, marketing.</p>
+          <h3 class="role-title">Chief Marketing Officer</h3>
+          <span class="role-company">Blank Beauty</span>
           <ul class="role-wins">
-            <li>Grew DTC revenue from near-zero to consistent <b>$30K/month</b> within the first quarter.</li>
-            <li>Earned editorial coverage in <b>WSJ, Forbes, Vogue Business, Entrepreneur</b> — pickup was editorial, not bought.</li>
-            <li>Launched proprietary <b>"Huey"</b> customizable nail polish technology.</li>
-            <li>Developed the <b>Complexion category expansion</b> playbook — debuted CosmoProf Miami, Jan 2026.</li>
-            <li>Built the Customer Advisory Board and consumer research engine across Reddit + private focus groups.</li>
-          </ul>
+          <li data-id="blank-dtc">Led the B2B-to-DTC transition, owning positioning and go-to-market and building the marketing function across CRM, paid media, organic social, creator partnerships and PR. Grew DTC revenue from near-zero to $30K/month in the first quarter.</li>
+          <li data-id="blank-identity">Was the first to articulate the brand: new brand identity, packaging and creative production, replacing AI-generated product renders with the brand's first real photography, copy and social, plus the brand book and messaging guidelines.</li>
+          <li data-id="blank-launches">Created every product launch and every nail color released, based on trend reports and my own analysis of customer data.</li>
+          <li data-id="blank-cosmoprof">Owned marketing and messaging for the Custom Complexion launch (spring 2026), which debuted at CosmoProf Miami. Led the trade show booth design and execution, booking 30+ partner meetings and securing activation offers from ORLY and IPSY.</li>
+          <li data-id="blank-paid">Put the brand's first PR and paid media agencies in place. Scaled paid media from $10K to $100K/month at a sustained 3.0 ROAS, using campaign reporting and creative testing to guide budget allocation.</li>
+          <li data-id="blank-team">Managed 2 direct reports and led the formula, product and sales department heads on a dotted line, plus external agencies. Moved the team from Basecamp and Google Drive onto Notion, Asana and Slack, with cross-channel reporting, campaign reviews and creative workflows.</li>
+          <li data-id="blank-social">Built creator and social programs to 12K+ organic followers. Earned press in WSJ, Forbes, Vogue Business and Entrepreneur, with no paid placement.</li>
+        </ul>
           <div class="role-cover"><img src="./experience-blankbeauty-1.jpg" alt="" onerror="this.style.display='none'"></div>
-          <p class="role-cover-cap">produced by <em>hm*</em></p>
+          <p class="role-cover-cap" aria-label="Work by Hannah McGough"><span aria-hidden="true" style="color:#000;font:900 30px/1 Helvetica,Arial,sans-serif">*</span></p>
         </div>
       </div>
 
       <!-- BEAUTY BAKERIE DIRECTOR -->
       <div class="role">
         <div class="role-meta">
-          <span class="role-dates">Sep 2019 — Jul 2020 <span class="duration">11 mos</span></span>
+          <span class="role-dates">2019 – 2020</span>
           <span class="role-tag">In-house · Director</span>
         </div>
         <div class="role-body">
-          <h3 class="role-title">Director of Marketing<span class="it">Beauty Bakerie Cosmetics</span></h3>
-          <span class="role-company">Beauty Bakerie · Full-time</span>
-          <p class="role-desc">After supporting the brand at Riley Rose, invited into a custom role leading <b>integrated marketing, creative, and PR</b> for the DTC business — overseeing digital growth and the 360 brand calendar across global prestige retail (ULTA, Nordstrom, Target, CVS, Douglas, Selfridges).</p>
+          <h3 class="role-title">Director of Marketing &amp; E-commerce</h3>
+          <span class="role-company">Beauty Bakerie</span>
           <ul class="role-wins">
-            <li>Repositioned the brand for global prestige retail expansion across packaging, web, creative campaigns, and sub-brand development.</li>
-            <li>Scaled DTC to <b>$200K/month</b>; PR placements including GMA and CosmoProf keynote.</li>
-            <li>Brand sold in acquisition during tenure.</li>
-          </ul>
+          <li data-id="bakerie-reposition">Owned e-commerce and the brand's look as it scaled into major retail: refreshed packaging, rebuilt the website, brought in stronger design and photography talent, and led founder-led campaigns, giving the retail team the brand to back its pitches to Selfridges, Morphe, CVS, Nordstrom, ULTA, Target and Douglas.</li>
+          <li data-id="bakerie-dtc">Scaled DTC e-commerce to $200K/month through CRM, email automation and a creator program adding 20 new influencer partnerships a month.</li>
+          <li data-id="bakerie-founder">Became the brand's first dedicated DTC lead, a role the founder had run herself. Reported to the CMO and partnered directly with the founder on brand strategy, setting the brand focus each month and leading 360 campaigns across email, website, social and paid. Managed 2 direct reports (web development and site engineering). Secured Good Morning America and a CosmoProf keynote.</li>
+        </ul>
           <div class="role-cover"><img src="./experience-beauty-bakerie-1.jpg" alt="" onerror="this.style.display='none'"></div>
-          <p class="role-cover-cap">produced by <em>hm*</em></p>
+          <p class="role-cover-cap" aria-label="Work by Hannah McGough"><span aria-hidden="true" style="color:#000;font:900 30px/1 Helvetica,Arial,sans-serif">*</span></p>
         </div>
       </div>
 
       <!-- FOREVER 21 / RILEY ROSE -->
       <div class="role">
         <div class="role-meta">
-          <span class="role-dates">Jul 2017 — Sep 2019 <span class="duration">2 yrs 3 mos</span></span>
-          <span class="role-tag">In-house · Founding Team</span>
+          <span class="role-dates">2017 – 2019</span>
+          <span class="role-tag">In-house · Brand Education</span>
         </div>
         <div class="role-body">
-          <h3 class="role-title">Head of Brand Marketing<span class="it">Riley Rose · Forever 21 · 0→1</span></h3>
-          <span class="role-company">Forever 21 · Los Angeles</span>
-          <p class="role-desc">Recruited as a founding team member for new beauty and home goods retail concept <b>Riley Rose (20+ stores)</b> — establishing brand positioning, buyer-brand relationships, visual merchandising, and the in-store experience.</p>
+          <h3 class="role-title">Head of Brand Education (Head of Service &amp; Selling)</h3>
+          <span class="role-company">Forever 21 / Riley Rose</span>
           <ul class="role-wins">
-            <li>Brand foundation: name, voice, identity, in-store experience principles.</li>
-            <li>Merchandising strategy across beauty, gifting &amp; lifestyle SKUs.</li>
-            <li>Launch marketing &amp; PR across digital and 20+ retail locations.</li>
-            <li>Buyer relationships across emerging consumer brands.</li>
-            <li>Notable first-retailer launches: Dedcool, Truly Beauty, Starface, Belgian Boys </li>
-          </ul>
+          <li data-id="riley-department">Built the department from scratch as its first head, reporting to Forever 21's VP of Operations: brand education, in-store beauty services, skincare-expert and facialist certifications, a hiring program for licensed cosmetologists and estheticians with a pay premium, and the company's first learning management system for brand training.</li><li data-id="riley-services">Created and ran the in-store beauty services program, with brand-sponsored makeovers and services unlocked by a minimum spend, which was tied to 16% of total Riley Rose revenue. Tracked through receipt redemptions and customer satisfaction surveys I wrote and launched.</li>
+          <li data-id="riley-launch">As brand lead before launch, shaped the store concept and brand mix with the founding family and buyers, trained the apparel visual merchandising team on multi-brand beauty fixtures, sat in on brand pitch calls, and helped indie brands get retail-ready for their first launch.</li><li data-id="riley-brandlead">Served as the brand lead: owned how partner brands showed up in store (print, visual merchandising, displays, planograms, installs and buyer placements) and on Riley Rose's site and social. The only team member with multi-brand merchant experience, from Sephora.</li>
+          <li data-id="riley-sourcing">Sourced, pitched and onboarded indie and Korean beauty brands across 20+ locations, including COSRX and TONYMOLY, and brought Dedcool, Starface and Truly Beauty into retail.</li>
+          <li data-id="riley-training">Developed national training for 200+ beauty professionals and service standards later adopted across 300+ Forever 21 stores.</li>
+        </ul>
           <div class="role-cover"><img src="./experience-rileyrose-1.jpg" alt="" onerror="this.style.display='none'"></div>
         </div>
       </div>
@@ -364,19 +367,16 @@
       <!-- SEPHORA MERCHANT TEAM -->
       <div class="role">
         <div class="role-meta">
-          <span class="role-dates">Sep 2016 — Jun 2017 <span class="duration">10 mos</span></span>
+          <span class="role-dates">2016 – 2017</span>
           <span class="role-tag">In-house · Merchant</span>
         </div>
         <div class="role-body">
-          <h3 class="role-title">Merchant Team<span class="it">Lifestyle &amp; Trend</span></h3>
-          <span class="role-company">SEPHORA · San Francisco Bay Area</span>
-          <p class="role-desc">Shipped exec team a personal mailer pitch and was offered a role on any Merchant team — chose <b>Lifestyle &amp; Trend</b>, supporting emerging brand discovery and launch into Sephora's national retail footprint.</p>
+          <h3 class="role-title">Merchandise Coordinator, Lifestyle &amp; Trend (Buying Team)</h3>
+          <span class="role-company">Sephora</span>
           <ul class="role-wins">
-            <li>Brand vetting and merchant fit assessment for the Skincare Desk.</li>
-            <li>Cross-functional choreography between emerging brand teams &amp; Sephora buyers.</li>
-            <li>Launch readiness — positioning, GTM, retail-creative alignment.</li>
-            <li>Brands supported include belif, COOLA, Glow Recipe, Kopari, Sol de Janeiro, Supergoop.</li>
-          </ul>
+          <li data-id="sephora-portfolio">Supported a $200M merchandising portfolio across spa, sun, tanning and K-beauty, with sales and performance reporting to inform assortment and retail marketing.</li>
+          <li data-id="sephora-launches">As part of the team that brought K-beauty to major US retail, supported the US launch of brands that became category leaders, including Laneige, Glow Recipe, Sol de Janeiro and Supergoop.</li>
+        <li data-id="sephora-nps">Reviewed new product submissions for every merchant team (color, hair, men's and fragrance), screening emerging brands against the head merchants' criteria and setting up buyer meetings.</li></ul>
           <div class="role-cover"><img src="./experience-sephora-1.jpg" alt="" onerror="this.style.display='none'"></div>
         </div>
       </div>
@@ -485,11 +485,10 @@
           <a href="mailto:hello@hannahmcgough.com">Email</a>
         </div>
       </div>
+      <p style="font-size:12px;margin-top:24px"><a href="inquiry.html">Full CV available on request</a></p>
     </footer>
 
   </div>
-
-  <div class="version">Mock <b>v5</b> · experience</div>
 
 <script>
 (() => {
@@ -513,3 +512,4 @@
 </script>
 </body>
 </html>
+
