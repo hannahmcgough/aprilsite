@@ -543,7 +543,21 @@
 <meta property="og:url" content="https://www.hannahmcgough.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.hannahmcgough.com/og-image.jpg">
-</head>
+<style>
+.hero-primary{gap:12px!important;margin-top:26px}
+.hero-button{display:inline-flex;align-items:center;padding:13px 18px;border:1px solid #000;border-radius:100px;font-size:12px;font-weight:700;letter-spacing:.04em;background:#fff;color:#000;transition:background .2s,color .2s}
+.hero-button:hover,.hero-button:focus-visible{background:#000;color:#fff}
+.hero-secondary{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 12px;margin-top:18px;font-size:12px;line-height:1.5}
+.hero-secondary>a{padding:4px 0;text-decoration:none}
+.hero-secondary>a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero-secondary details.client-list{margin:0;max-width:100%;font-size:inherit}
+.hero-secondary details.client-list>summary{font-size:12px;text-transform:none;letter-spacing:0;padding:4px 0;border:0;font-weight:400}
+.hero-secondary .roster{max-width:680px}
+.section-nav{border-top:0;position:relative}
+.section-nav::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#7AADE8,#C2BAEC 12%,#C2BAEC 40%,#A9C27A 52%,#EBFB79 65%,#F294BF 79%,#E92A99 91%,#FFB18E)}
+.snav-item:last-child{border-right:0}
+@media(max-width:640px){.hero-primary{flex-wrap:wrap}.snav-item{min-width:0;flex:1 1 100%;border-right:0;border-bottom:1px solid var(--hair)}.snav-item:last-child{border-bottom:0}}
+</style></head>
 <body>
 
   <!-- BOOT -->
@@ -627,16 +641,17 @@
             <span>Bangkok · Open to U.S. and international roles</span>
           </div>
 
-          <div class="actions">
-            <a href="#i" class="btn-line">See the work <span class="arr">→</span></a>
-            <a href="experience.html" class="btn-line">Career &amp; CV <span class="arr">→</span></a>
-            <a href="mailto:hello@hannahmcgough.com?subject=Portfolio%20request&amp;body=Hi%20Hannah%20%E2%80%94%20I%27d%20like%20to%20see%20your%20full%20portfolio." class="btn-line">Request full portfolio <span class="arr">↗</span></a>
+          <div class="actions hero-primary">
+            <a href="#i" class="hero-button">Explore the work ↓</a>
+            <a href="experience.html" class="hero-button">Experience &amp; CV ↗</a>
           </div>
-
-          <a class="btn-line" href="https://www.instagram.com/byhmstudio" target="_blank" rel="noopener">Campaign work on Instagram <span class="arr">↗</span></a>
-
+          <div class="hero-secondary">
+            <a href="mailto:hello@hannahmcgough.com?subject=Portfolio%20request">Request portfolio ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://www.instagram.com/byhmstudio" target="_blank" rel="noopener">Instagram ↗</a>
+            <span aria-hidden="true">·</span>
           <details class="client-list">
-            <summary>View full client list <span class="ico">+</span></summary>
+            <summary>Client list <span class="ico">+</span></summary>
             <div class="roster">
               <div class="roster-row">
                 <span class="pill pill-lime">Creative</span>
@@ -664,6 +679,7 @@
               </div>
             </div>
           </details>
+          </div>
         </div>
       </div>
         <figure class="hero-campaigns">
@@ -678,23 +694,19 @@
 
     <!-- ════════════ SECTION NAV ════════════ -->
     <nav class="section-nav" aria-label="Page sections">
-      <div class="snav-intro">
-        <span class="snav-intro-pill"><span class="snav-dot"></span>Jump around &darr;</span>
-      </div>
       <div class="snav-inner">
         <a href="#i" class="snav-item">
           <span class="snav-roman">I</span>
-          <div class="snav-text"><span class="snav-title">Brand Builds</span><span class="snav-sub">0→1 · campaigns · identity</span></div>
+          <div class="snav-text"><span class="snav-title">Brand Builds <span aria-hidden="true">↓</span></span><span class="snav-sub">0→1 · campaigns · identity</span></div>
         </a>
         <a href="#ii" class="snav-item">
           <span class="snav-roman">II</span>
-          <div class="snav-text"><span class="snav-title">Practice</span><span class="snav-sub">how I work &middot; USPs</span></div>
+          <div class="snav-text"><span class="snav-title">Practice <span aria-hidden="true">↓</span></span><span class="snav-sub">how I work &middot; USPs</span></div>
         </a>
         <a href="#iii" class="snav-item">
           <span class="snav-roman">III</span>
-          <div class="snav-text"><span class="snav-title">Field Notes</span><span class="snav-sub">writing &middot; thinking</span></div>
+          <div class="snav-text"><span class="snav-title">Field Notes <span aria-hidden="true">↓</span></span><span class="snav-sub">writing &middot; thinking</span></div>
         </a>
-        <span class="snav-cta">&larr; click to jump</span>
       </div>
     </nav>
 
