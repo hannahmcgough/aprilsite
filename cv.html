@@ -11,9 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
 <style>
   :root{
-    --chartreuse:#EBFB79; --lilac:#C2BAEC; --peach:#F4C9A8; --cream:#F4EDE7; --cream-deep:#E2DBCE;
-    --ink:#1A1817; --ink-soft:#5C504C; --ink-mute:#8C8079;
-    --hair:rgba(26,24,23,.16); --gutter:clamp(24px,4vw,72px);
+    --chartreuse:#ffffff; --lilac:#ffffff; --peach:#ffffff; --cream:#ffffff; --cream-deep:#ffffff;
+    --ink:#000000; --ink-soft:#000000; --ink-mute:#000000;
+    --hair:rgba(0,0,0,.16); --gutter:clamp(24px,4vw,72px);
     --ease:cubic-bezier(.7,0,.2,1);
   }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -73,7 +73,7 @@
   .role-meta{display:flex;flex-direction:column;gap:8px}
   .role-dates{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
   .role-loc{font-size:12px;color:var(--ink-mute)}
-  .tag{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);padding:4px 10px;background:rgba(26,24,23,.07);border-radius:100px;align-self:flex-start}
+  .tag{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);padding:4px 10px;background:rgba(0,0,0,.07);border-radius:100px;align-self:flex-start}
   .tag.current{background:var(--chartreuse);color:var(--ink)}
   .tag.lilac{background:var(--lilac);color:var(--ink)}
   .tag.founder{background:var(--peach);color:var(--ink)}
@@ -87,7 +87,7 @@
   .wins li{display:flex;gap:12px;align-items:flex-start}
   .wins li::before{content:"✦";color:var(--ink);font-size:11px;flex-shrink:0;padding-top:4px;opacity:.55}
   .wins b{font-weight:600}
-  .sub{margin-top:18px;padding:18px 20px;background:rgba(26,24,23,.04);border-left:2px solid var(--chartreuse)}
+  .sub{margin-top:18px;padding:18px 20px;background:rgba(0,0,0,.04);border-left:2px solid var(--chartreuse)}
   .sub-label{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink-mute);margin-bottom:10px}
   .sub .wins{margin-top:0}
   .see{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:2px}
@@ -100,8 +100,8 @@
 
   /* FOOTER */
   .footer{margin-top:clamp(48px,7vh,88px);background:var(--ink);color:var(--cream);padding:36px var(--gutter)}
-  .footer-row{max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(238,233,226,.6);font-weight:500}
-  .footer a{border-bottom:1px solid rgba(238,233,226,.3)}
+  .footer-row{max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:500}
+  .footer a{border-bottom:1px solid rgba(255,255,255,.3)}
   .footer a:hover{color:var(--chartreuse);border-color:var(--chartreuse)}
 
   @media screen and (max-width:980px){
@@ -218,12 +218,13 @@
  #featured li{break-inside:avoid}
 }
 </style>
+<link rel="stylesheet" href="/monochrome.css?v=20261215">
 </head>
 <body>
 <div class="page">
 
   <nav class="nav">
-    <a href="/" class="wordmark"><img src="./logo.png" alt="hm*" onerror="this.outerHTML='&lt;span class=&quot;txt&quot;&gt;hm*&lt;/span&gt;'"></a>
+    <a  href="/" class="wordmark studio-mark" aria-label="Hannah McGough home"><span class="studio-star" aria-hidden="true">*</span><span class="studio-name">hannah mcgough</span></a>
     <div class="nav-actions">
       <a href="/" class="hide-sm">See the work <span class="arr">→</span></a>
       <button class="pdf" onclick="window.print()">Download PDF <span class="arr">↓</span></button>
@@ -460,5 +461,5 @@ tabs.forEach((tab, index) => {
 });
 selectLens(new URL(location.href).searchParams.get('lens'), false);
 </script>
-</body>
+<div class="cursor" id="cursor" aria-hidden="true"><div class="cursor-i"></div></div><script src="/studio-cursor.js" defer></script></body>
 </html>
