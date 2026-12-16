@@ -15,3 +15,6 @@ body.case-studies-page>.page{display:contents}
 html{scroll-padding-top:130px}
 @media(max-width:1150px){html{scroll-padding-top:180px}}
 @media(prefers-reduced-motion:reduce){.studio-star{animation:none}.studio-name{transition:none}}
+.page>.nav .studio-mark .studio-name{left:100px;right:auto;top:50%;transform:translateY(-50%);max-width:calc(100vw - 130px)}
+@media(hover:none){.page>.nav .studio-mark .studio-name{position:static;transform:none;max-width:none}}
+@media(max-width:600px) and (hover:hover){.page>.nav .studio-mark .studio-name{left:82px}}
