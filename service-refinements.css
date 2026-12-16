@@ -1,0 +1,47 @@
+/* Calm, consistent service and project pages. */
+.service-page .hero h1,.service-page .xr-hero h1,.project-page h1{font-family:Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:-.055em;line-height:1.02;font-size:clamp(48px,7.5vw,104px)}
+.service-page .hero{padding-block:64px}
+.service-page .button{border-radius:100px;box-shadow:none;line-height:1.4}
+.service-page .price,.service-page .proof-package{box-shadow:none}
+.service-page .proof-head{margin-bottom:30px}
+.service-page .proof-head h2{font-size:clamp(32px,4vw,48px);line-height:1.1;margin-bottom:14px}
+.service-page .proof-head p{font-size:17px;line-height:1.6}
+.service-page .case-grid{gap:28px}
+.service-page .proof .case.case-photo{display:flex;padding:0 0 28px;border:0;border-bottom:1px solid #d0d0d0;background:#fff;overflow:visible;min-width:0}
+.service-page .case .case-backdrop{position:static;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;opacity:1;z-index:auto;margin-bottom:24px}
+.service-page .case .kicker{font-size:10px;letter-spacing:.1em;color:#555}
+.service-page .case h3{font:700 clamp(26px,3vw,36px)/1.1 Helvetica,Arial,sans-serif;margin:12px 0}
+.service-page .case .proof-package{padding:0;border:0;background:none;margin:0 0 18px;font-size:12px;text-transform:none;letter-spacing:0;color:#555}
+.service-page .case .proof-package span{display:none}
+.service-page .case .big{font:400 18px/1.55 Helvetica,Arial,sans-serif;margin-bottom:20px;max-width:48ch}
+.service-page .case .result{border:0;margin:auto 0 0;padding:0;text-transform:none;letter-spacing:0}
+.service-page .case .result .case-button{background:transparent;color:#111;border:0!important;border-radius:0!important;padding:0;box-shadow:none;font-size:12px;text-decoration:underline;text-underline-offset:5px}
+.project-page{--g:clamp(22px,5vw,72px)}
+.project-page .hero{padding-block:64px}
+.project-page .eyebrow{font-size:10px;letter-spacing:.12em}
+.project-page .lead{font-size:clamp(21px,2.4vw,30px);line-height:1.35}
+.project-page .copy,.project-page .problem-copy,.project-page .direction-copy p,.project-page .close p{font-size:17px;line-height:1.7}
+.project-page .title,.project-page .problem h2,.project-page .directions h2,.project-page .close h2{font-size:clamp(30px,4vw,48px);line-height:1.12;letter-spacing:-.035em}
+.project-page .direction h3{font-size:clamp(28px,3.5vw,42px);line-height:1.15}
+.project-page .timecard,.project-page .package{box-shadow:none;transform:none;background:none;border:0;border-top:1px solid #d0d0d0;padding:18px 0;margin-top:28px;font-size:12px;letter-spacing:.04em}
+.project-page .mood{padding:0;background:transparent}
+.project-page .mood img,.project-page .doc,.project-page .doc img{transform:none!important;box-shadow:none!important}
+.project-page .mood figcaption{color:#555}
+.project-page .doc{border:1px solid #d0d0d0;background:#fff;padding:14px}
+.project-page .count{font-size:clamp(70px,10vw,130px)}
+.project-page .quote{font-family:"Reenie Beanie",cursive!important;font-size:clamp(30px,3.4vw,44px)!important;line-height:1.15}
+.xr-page .xr-section{padding-block:clamp(48px,6vw,80px)}
+.xr-page .xr-hero{min-height:0;padding-block:72px}
+.xr-page .xr-diagnosis,.xr-page .xr-session-aside,.xr-page .xr-pull{font-family:"Reenie Beanie",cursive;font-style:normal;font-size:clamp(30px,3.5vw,44px);line-height:1.12}
+.xr-page .xr-section h2{font-weight:700;font-size:clamp(34px,4.5vw,58px);line-height:1.1;letter-spacing:-.04em;margin-bottom:28px}
+.xr-page .xr-grid{gap:32px}
+.xr-page .xr-step p,.xr-page .xr-audience{font-size:18px;line-height:1.65}
+.xr-page .xr-number{font-family:"Instrument Serif",serif;color:#aaa;font-size:48px}
+.xr-page .xr-row{padding-block:24px}
+.xr-page .xr-slip{transform:none;border:1px solid #d0d0d0;background:#fff;padding:clamp(24px,4vw,44px)}
+.xr-page .xr-slip::before,.xr-page .xr-slip::after{display:none}
+.xr-page .xr-slip-price{font-size:18px;line-height:1.6;border-bottom:1px solid #d0d0d0}
+.xr-page .xr-black .button.outline{border-color:#777!important}
+.xr-page .xr-note{max-width:54ch;line-height:1.6;color:#bbb}
+.site-header-shell{display:contents}
+@media(max-width:760px){.service-page .case-grid{grid-template-columns:1fr}.service-page .hero,.project-page .hero,.xr-page .xr-hero{padding-block:44px}.project-page .deck,.project-page .split{gap:24px}.xr-page .xr-actions .button{width:100%;text-align:center}.xr-page .xr-hero h1{font-size:64px}.xr-page .xr-illustration svg{height:260px}.project-page .direction{gap:24px}}
