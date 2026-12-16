@@ -84,3 +84,7 @@ figure figcaption{padding-top:12px;margin-top:0;line-height:1.5}
 #ii .personal-story-grid{padding:24px 0 36px}
 #ii>.philosophy{padding-top:48px;padding-bottom:48px}
 @media(max-width:700px){#ii>.chapter{grid-template-columns:auto 1fr;gap:16px}#ii>.chapter .meta{grid-column:2;text-align:left;font-size:9px}#ii .personal-story-grid{padding-top:16px}}
+/* Soft mixed-hue ribbon, drifting left to right without rainbow sequencing. */
+.section-nav::before{background:linear-gradient(90deg,#7AADE8 0%,#F294BF 8%,#C2BAEC 17%,#EBFB79 25%,#FFB18E 33%,#E92A99 40%,#A9C27A 46%,#7AADE8 50%,#F294BF 58%,#C2BAEC 67%,#EBFB79 75%,#FFB18E 83%,#E92A99 90%,#A9C27A 96%,#7AADE8 100%)!important;background-size:200% 100%!important;animation:studio-ribbon-drift 18s linear infinite}
+@keyframes studio-ribbon-drift{from{background-position:100% 50%}to{background-position:0% 50%}}
+@media(prefers-reduced-motion:reduce){.section-nav::before{animation:none;background-position:50% 50%}}
