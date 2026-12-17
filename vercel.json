@@ -7,6 +7,10 @@
     {
       "source": "/cv",
       "destination": "/cv.html"
+    },
+    {
+      "source": "/newsletter/december",
+      "destination": "/newsletter/december.html"
     }
   ],
   "redirects": [
